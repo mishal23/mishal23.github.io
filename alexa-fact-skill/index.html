@@ -1,545 +1,133 @@
-<!DOCTYPE html><html><head><meta charSet="utf-8"/><meta http-equiv="x-ua-compatible" content="ie=edge"/><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/><meta name="generator" content="Gatsby 5.10.0"/><meta name="theme-color" content="#2d2a2a"/><style data-href="/styles.5c4fe770c71385199f85.css" data-identity="gatsby-global-css">*{box-sizing:border-box}body,html{margin:0;padding:0}body{background:#f8f8f8;color:#333;font-family:Inter,sans-serif;font-size:18px;font-weight:400;line-height:1.6em}a{color:#000;text-decoration:none;word-break:break-word}a:hover{color:#06f;text-decoration:underline;text-decoration-color:#06f;text-decoration-thickness:2px}code{background:#f4f4f4;color:#000;display:inline-block;font-size:.9em;padding:3px 5px}pre code{display:block}.post .highlight{background:#f4f4f4;padding:5px}button,html,input,select,textarea{color:#333}::selection{background:#000;color:#fff;text-shadow:none}hr{border:0;border-top:1px solid #eee;display:block;height:1px;margin:15px 0;padding:0}img{max-width:100%}a img{border:none}figure{margin:0;text-align:center}fieldset{border:0;margin:0;padding:0}textarea{resize:vertical}blockquote{background:#f6f6f6;border-left:5px solid;border-color:#000;font-style:italic;padding:5px 15px}blockquote cite{font-size:70%;opacity:.8}blockquote em{font-weight:600}h1,h2,h3,h4,h5,h6{font-weight:500;line-height:1.3em;margin:45px 0 20px}h1{font-size:2.75rem}h2{font-size:2rem}h3{font-size:1.6rem}h4{font-size:1.2rem}h5{font-size:1rem}h6{font-size:.9rem}.align-center{text-align:center}.align-left{text-align:left}.align-right{text-align:right}.float-right{float:right}figure.float-right{margin:0 15px}.text-small{font-size:.875em}ul{padding-left:15px}ul.flat{margin:0;padding:0}ul.flat li{display:inline-block;list-style:none;margin-left:0}.prevent-collapse{min-height:.1rem}.post ul li{margin-bottom:10px}.highlight pre{background-color:transparent!important;margin-bottom:0;margin-top:0;padding:20px}.wrap{background:#fff;margin:0 auto;padding:60px 75px}.container{max-width:950px;min-width:320px}.header{display:flex;flex-wrap:wrap;margin-bottom:90px}.header .logo,.header nav{flex-grow:1}.header nav{line-height:1em;text-align:right}.header .logo{font-size:1.5em;font-weight:500}.header nav a{color:#06f;display:inline-block;margin-left:30px}.header nav .feed img{height:auto;width:16px}.header .site-description nav{border:none;margin:0 0 0 15px;min-width:50px;padding:0}.header .site-description nav ul svg{max-height:15px}.anchor-force-highlight{color:#06f;text-decoration:underline}.section .section-header{color:#999;font-size:.75rem;font-weight:600;letter-spacing:1px;margin-bottom:20px;text-transform:uppercase}.posts .post{margin-bottom:60px}.post.blurb .post-header{margin:0 0 15px}.post.blurb .title{margin:0}.post.blurb .date{color:#888}.post .content{border-bottom:1px solid #ddd;margin-bottom:30px;padding-bottom:30px}.post .content a{color:#06f;text-decoration:underline}.post .content a:hover{color:#000;text-decoration-color:#000}.post .post-header{margin-bottom:30px}.post .draft-label{background-color:#f9f2f4;border-radius:4px;color:#000;margin-left:6px;padding:2px 4px;text-decoration:none}.post .author{display:flex;font-size:.875em;line-height:1.35em;margin-top:30px}.post .author .avatar{flex:0 0 64px}.post .author img{border-radius:100%;display:inline-block;margin-right:15px;max-width:64px}.post .author .desig{color:#888}.post .author span{display:inline-block}.post .author .date{margin-top:5px}.post .author .urls{font-size:.775em}.post .author .urls a{color:#888;margin-right:5px}.projects{margin-top:60px}.projects .item{display:flex;margin-bottom:30px}.projects .name{flex:40% 1}.projects .description{flex:60% 1}.projects h3{margin:0}.projects p{margin:0 0 10px}.projects .date{color:#999;font-size:.875em}h1.intro{margin:0 0 120px}.intro .highlight{border-bottom:5px solid #06f}code[slot=code]{display:none}.description a{color:#06f;text-decoration:underline}.footer{color:#999;font-size:.75em;margin:30px 0;text-align:center}.footer a{color:#666}.footer a:hover{color:#06f}.footer .social{margin-top:5px;padding:0}.footer ul{list-style-type:none;margin:0}.footer .social li{display:inline-block;margin-right:10px}.tag-cloud{margin-top:20px}.tag-cloud a{margin-right:15px}.tags a{border:1px solid #333;border-radius:3px;color:#333;display:inline-block;font-size:.95em;line-height:20px;margin:0 10px 0 0;padding:0 6px;text-decoration:none}.tag-header{text-align:center}.pagination{display:flex;justify-content:space-between;margin:0;padding:0;text-align:left}.pagination li{display:inline-block;list-style:none;margin:0;padding:0}.pagination .page-prev{margin-right:20px;padding-right:20px}.pagination .page-item.page-prev{text-align:left}.pagination .page-item.page-next{text-align:right}div.newsletter{background:#2d2a2a;border:3px solid #2d2a2a;border-radius:5px;color:#fff;margin:1.5em auto;padding:1.5em}.newsletterform-item label{display:inline-block;font-size:1rem;margin-bottom:.5rem;max-width:100%}.newsletterform-item input{height:2.5rem;padding:0;text-indent:.75rem}.newsletterform-item textarea{height:8rem;overflow:auto;padding:.75rem}.newsletterform-item input,.newsletterform-item textarea{border:1px solid #ccc;font-size:.9rem;margin-bottom:15px;outline:0;transition:all .7s ease;width:100%}.newsletterform-item:last-child{margin:1rem 0 2rem}.newsletterform-btn{background-color:#2d2a2a;border:0;border-radius:0;color:#faf9f9;cursor:pointer;display:inherit;font-size:.8rem;letter-spacing:2px;margin:0 auto;outline:0;padding:1rem 1.5rem;text-transform:uppercase;transition:all .4s;width:100%}.newsletterform-btn:hover{background:#ccc;color:#2d2a2a}table{border-collapse:collapse;width:100%}table td,table th{border:1px solid #ddd;padding:8px}table tr:nth-child(2n){background-color:#f2f2f2}.social-icons{font-size:1.3rem}@media (max-width:940px){.wrap{padding:30px}.posts{display:block}.posts .post{margin-bottom:60px}}@media (max-width:550px){.header{display:block}.header .nav{margin-top:30px;text-align:left}.header .nav a{margin:0 30px 0 0}.float-right{float:none}figure.float-right{margin:15px 0}}code{white-space:pre-wrap}</style><style>.gatsby-image-wrapper{position:relative;overflow:hidden}.gatsby-image-wrapper picture.object-fit-polyfill{position:static!important}.gatsby-image-wrapper img{bottom:0;height:100%;left:0;margin:0;max-width:none;padding:0;position:absolute;right:0;top:0;width:100%;object-fit:cover}.gatsby-image-wrapper [data-main-image]{opacity:0;transform:translateZ(0);transition:opacity .25s linear;will-change:opacity}.gatsby-image-wrapper-constrained{display:inline-block;vertical-align:top}</style><noscript><style>.gatsby-image-wrapper noscript [data-main-image]{opacity:1!important}.gatsby-image-wrapper [data-placeholder-image]{opacity:0!important}</style></noscript><script type="module">const e="undefined"!=typeof HTMLImageElement&&"loading"in HTMLImageElement.prototype;e&&document.body.addEventListener("load",(function(e){const t=e.target;if(void 0===t.dataset.mainImage)return;if(void 0===t.dataset.gatsbyImageSsr)return;let a=null,n=t;for(;null===a&&n;)void 0!==n.parentNode.dataset.gatsbyImageWrapper&&(a=n.parentNode),n=n.parentNode;const o=a.querySelector("[data-placeholder-image]"),r=new Image;r.src=t.currentSrc,r.decode().catch((()=>{})).then((()=>{t.style.opacity=1,o&&(o.style.opacity=0,o.style.transition="opacity 500ms linear")}))}),!0);</script><link rel="icon" href="/favicon-32x32.png?v=83c1b219b8968b6c5ed1ac2ce0eb2933" type="image/png"/><link rel="manifest" href="/manifest.webmanifest" crossorigin="anonymous"/><link rel="apple-touch-icon" sizes="192x192" href="/favicon/android-chrome-192x192.png?v=83c1b219b8968b6c5ed1ac2ce0eb2933"/><link rel="apple-touch-icon" sizes="512x512" href="/favicon/android-chrome-512x512.png?v=83c1b219b8968b6c5ed1ac2ce0eb2933"/><link rel="preconnect" href="https://www.googletagmanager.com"/><link rel="dns-prefetch" href="https://www.googletagmanager.com"/><link rel="sitemap" type="application/xml" href="/sitemap-index.xml"/></head><body><div id="___gatsby"><div style="outline:none" tabindex="-1" id="gatsby-focus-wrapper"><section class="container wrap"><div class="header"><div class="logo"><a href="/">Mishal Shah</a></div><nav class="nav"><a href="/about/">About</a><a href="/projects/">Projects</a><a href="/talks/">Talks</a><a href="/contact/">Contact</a></nav></div><div class="post"><div class="post-header"><h1 class="title">Alexa Fact Skill</h1><div class="date">July 25, 2018</div></div><div class="content"><div><h2>Introduction</h2>
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Alexa Fact Skill | Mishal Shah</title><meta name="description" content="Learning to build a voice user interface is a great skill to have as devices like the Amazon Echo, and Google Home are gaining popularity. Find out more about how to develop a basic fact skill for Amazon Alexa."><meta name="keywords" content="alexa, alexa-developer, mishal23, skills, aws, aws lambda, serverless"><meta property="og:title" content="Alexa Fact Skill"><meta property="og:image" content="/mishal.jpeg"><meta property="og:description" content="Learning to build a voice user interface is a great skill to have as devices like the Amazon Echo, and Google Home are gaining popularity. Find out more about how to develop a basic fact skill for Amazon Alexa."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta name="twitter:creator" content="@1998Mishal"><meta name="twitter:image" content="/mishal.jpeg"><meta name="twitter:title" content="Alexa Fact Skill"><meta name="twitter:description" content="Learning to build a voice user interface is a great skill to have as devices like the Amazon Echo, and Google Home are gaining popularity. Find out more about how to develop a basic fact skill for Amazon Alexa."><meta name="google-site-verification" content="wg6y8Zfr2js7siVPGbi0_lRuc4TzTiqRgb8LviprCZw"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#2d2a2a"><link rel="stylesheet" href="/_astro/_slug_.CiHwvYc7.css"></head> <body> <section class="container wrap"> <div class="header"> <div class="logo"> <a href="/">Mishal Shah</a> </div> <nav class="nav"> <a href="/about"> About </a><a href="/projects"> Projects </a><a href="/talks"> Talks </a><a href="/contact"> Contact </a> </nav> </div>  <div class="post"> <div class="post-header"> <h1 class="title">Alexa Fact Skill</h1> <div class="date">July 25, 2018</div> </div> <div class="content">  <h2 id="introduction">Introduction</h2>
 <p>Learning to build a voice user interface is a great skill to have as devices like the Amazon Echo, and Google Home are gaining popularity. Amazon is currently running an incentive program this July(2018) for people developing Alexa Skills. You develop a new skill and get a limited-edition Alexa developer T-shirt! If more than 100 customers enable and use your skill in the first 30 days of publication, you could also receive an Echo Dot.</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 650px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/e50949f063c85837723a05e385e3a00d/ffe34/july-incentive.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 67.48466257668711%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAANCAIAAAAmMtkJAAAACXBIWXMAAAsTAAALEwEAmpwYAAABp0lEQVR42mP4jwr+/P79+8+fnz9/vH/14u+//z9//vz79+9/HIABjf/vH0jpq6vHr67o+vzyEVjkH2HNEBvu3buXnJjg5WCREB7gaq5bWVX94cMHXEYwIOt89uyZsbExEzOLiICAFB83Py8fAwNDbm4uUPbPnz/YNUNMBXo2PDycl49PWUFB3shIztZGVkVZVFSUn59/7969cAvQNUNEz549KyYmxsXNLSslpe3q7JCTIaekKComBrQ8MjISp2a45UAbMjMz5eXlxUVEZCQkRYSFpaWlw8LCTp8+jdXbDEjhDJJ7+fKlsrKyuLi4lLS0gICAmpranTt3CAQYXPr169caGhpCQkKSkpJ8fPxAzbdu3bp95+6Ll68wjUDX/PHjRwMDAz4+PgkJCR4eHi0trdOnz5hbWecXFWN6G13z9+/fra2tubm5gYEHJHV0dM6cOaOnqxsQFLbz0NnHz1HsR9f848cPS0tLFhYWERERIAnUfOPGTQd7O3sXL7+Y3OOnLyDbj548gRJXr17dv3//+fPnjx8/fu7cOWD8A/3y7v37X79+ogUYAMIOT5T0wBN1AAAAAElFTkSuQmCC'); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="July Incentive"
-        title=""
-        src="/static/e50949f063c85837723a05e385e3a00d/a6d36/july-incentive.png"
-        srcset="/static/e50949f063c85837723a05e385e3a00d/222b7/july-incentive.png 163w,
-/static/e50949f063c85837723a05e385e3a00d/ff46a/july-incentive.png 325w,
-/static/e50949f063c85837723a05e385e3a00d/a6d36/july-incentive.png 650w,
-/static/e50949f063c85837723a05e385e3a00d/e548f/july-incentive.png 975w,
-/static/e50949f063c85837723a05e385e3a00d/ffe34/july-incentive.png 1055w"
-        sizes="(max-width: 650px) 100vw, 650px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
-<p>Sounds pretty cool, right? Apart from the T-shirt or Echo Dot, you'll also learn to develop something for voice assistant. If this seems like an excellent opportunity, read ahead!</p>
-<h2>What is Alexa, and how it works</h2>
+<p><img alt="July Incentive" loading="lazy" decoding="async" fetchpriority="auto" width="1055" height="709" src="/_astro/july-incentive.B8leJYDa_1PxNjJ.webp" ></p>
+<p>Sounds pretty cool, right? Apart from the T-shirt or Echo Dot, you’ll also learn to develop something for voice assistant. If this seems like an excellent opportunity, read ahead!</p>
+<h2 id="what-is-alexa-and-how-it-works">What is Alexa, and how it works</h2>
 <p>Alexa is a cloud-based voice service that powers millions of voice experiences in the home. Devices Alexa powers include Amazon Echo, Echo Dot, Amazon Tap, and Amazon Fire TV.</p>
-<p>What is a <strong>skill</strong>? They are apps(programs) that extend Echo's functionality and features. There are a lot of amazing skills already being developed by Alexa developers from over the world. Check them out <a href="https://www.amazon.com/alexa-skills/b?ie=UTF8&#x26;node=13727921011" target="_blank" rel="nofollow">here</a>. They can answer questions, play trivia games, play music, set alarms, tell jokes, and many more. Here is how it works:</p>
+<p>What is a <strong>skill</strong>? They are apps(programs) that extend Echo’s functionality and features. There are a lot of amazing skills already being developed by Alexa developers from over the world. Check them out <a href="https://www.amazon.com/alexa-skills/b?ie=UTF8&#x26;node=13727921011" target="_blank" rel="nofollow noopener noreferrer">here</a>. They can answer questions, play trivia games, play music, set alarms, tell jokes, and many more. Here is how it works:</p>
 <ul>
 <li>User speaks something</li>
 <li>The skill (defined on the Amazon Developer Site) matches the question(keywords) with an Intent(what the user is trying to ask) and then sends this intent to an endpoint(an API call to the server like AWS Lambda)</li>
 <li>Lambda or your own server is where the data is stored. It has code to take the intent and return the relevant response, taken from the data.</li>
 <li>Echo speaks back this response to the user.</li>
 </ul>
-<h2>What do you need to start</h2>
+<h2 id="what-do-you-need-to-start">What do you need to start</h2>
 <ul>
-<li>An <a href="https://developer.amazon.com/" target="_blank" rel="nofollow">Amazon Developer account</a>, to create a skill.</li>
-<li>An <a href="https://developer.amazon.com/" target="_blank" rel="nofollow">Amazon AWS account</a>, to create a Lambda function.</li>
+<li>An <a href="https://developer.amazon.com/" target="_blank" rel="nofollow noopener noreferrer">Amazon Developer account</a>, to create a skill.</li>
+<li>An <a href="https://developer.amazon.com/" target="_blank" rel="nofollow noopener noreferrer">Amazon AWS account</a>, to create a Lambda function.</li>
 <li>An idea! The skill you create is an app, and just like any other app in the market, your app should have a good use case.</li>
 </ul>
-<h2>Creating the skill</h2>
-<p>I'll explain how to create a fact skill in this blog post. You can dive deeper to create some excellent skills. In the end, there is a list of amazing tutorials for you to learn more.</p>
-<p>Go to <a href="https://developer.amazon.com/" target="_blank" rel="nofollow">Amazon Developer Account</a> and sign in, and select Alexa.
-<span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 650px; "
-    >
-      <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 59.50920245398773%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAMCAIAAADtbgqsAAAACXBIWXMAAAsTAAALEwEAmpwYAAABZElEQVR42p1Ry07CQBTt76hrE3RhXJgQ3OnW+KeKGiIN9QVEjMHwkEKAzrSAnU7beTqdKaEsjMaT0+bk3nt6Z04t56lVbzze23bVqdcenBvbvrq+q97WFBvOc7P99tLq/ESrfHZZOb84PD7ZPyrvlCq7pcrewemuFr/SGgxHir1Bzv7Q1Ryvhdv/VHrcy4VbpCW3wRijlOqXAlFPmqaEpLpCTNF0CSGWKEBKoUpxHEdRlGhojRFC6hM4xrEhxqqlKpvNXMrXWAKaaSH/hNzMGQ1xUl+QYZiwNOEit+vjyPls+t5pD3pd+dWXq64MR1tmhKLZzPP9AEDfA5BzXjQvAzj6aE4nLkdjjiYy8XOzSkfdXk2rORSRJGVCcKZh1hOSdZOUI8yWIV0hRpmgWVdYGGMIAYQ+AEALCDQWy6VJUYUXLALPm5s6zMZgiJDaYJmzCc7N8jW4EJvUin9ETelExObO/8M3v7yAXCXFj+MAAAAASUVORK5CYII='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Alexa Amazon"
-        title=""
-        src="/static/21a90ec30b2e2b5f8b56c42e03dcbf82/a6d36/alexa-amazon.png"
-        srcset="/static/21a90ec30b2e2b5f8b56c42e03dcbf82/222b7/alexa-amazon.png 163w,
-/static/21a90ec30b2e2b5f8b56c42e03dcbf82/ff46a/alexa-amazon.png 325w,
-/static/21a90ec30b2e2b5f8b56c42e03dcbf82/a6d36/alexa-amazon.png 650w,
-/static/21a90ec30b2e2b5f8b56c42e03dcbf82/f96df/alexa-amazon.png 849w"
-        sizes="(max-width: 650px) 100vw, 650px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-    </span></p>
-<p>On the top-right, on the Alexa Page, hover over the <code>Your Alexa Consoles</code> and click Skills.
-<img src="./images/skill.png" alt="Alexa Skills"></p>
+<h2 id="creating-the-skill">Creating the skill</h2>
+<p>I’ll explain how to create a fact skill in this blog post. You can dive deeper to create some excellent skills. In the end, there is a list of amazing tutorials for you to learn more.</p>
+<p>Go to <a href="https://developer.amazon.com/" target="_blank" rel="nofollow noopener noreferrer">Amazon Developer Account</a> and sign in, and select Alexa.
+<img alt="Alexa Amazon" loading="lazy" decoding="async" fetchpriority="auto" width="849" height="504" src="/_astro/alexa-amazon.BgQgNn6z_Z2eOfwp.webp" ></p>
+<p>On the top-right, on the Alexa Page, hover over the <code>Your Alexa Consoles</code> and click Skills.</p>
 <p>Click on the <code>Create Skill</code> button.
-<span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 650px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/a0f0aaab7f50ca98638cc9c210b8ddf2/d93d9/create-skill.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 17.791411042944784%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAECAIAAAABPYjBAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAdElEQVR42pWOSw6AMAhEe3DP4dZDeBK3Ji49gL+2UKBOgproTkII82AIwVSZi1VLmcys/okQjygisHmF3V7xkdCVxPo5dVMM67rpTVXVT6Dx1YegXlD1YGnHvRmWwMyAnvg/pexNKfBUIsqZQIjYCSSm/vYJcMzq4MCqtF0AAAAASUVORK5CYII='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Alexa Create Skill"
-        title=""
-        src="/static/a0f0aaab7f50ca98638cc9c210b8ddf2/a6d36/create-skill.png"
-        srcset="/static/a0f0aaab7f50ca98638cc9c210b8ddf2/222b7/create-skill.png 163w,
-/static/a0f0aaab7f50ca98638cc9c210b8ddf2/ff46a/create-skill.png 325w,
-/static/a0f0aaab7f50ca98638cc9c210b8ddf2/a6d36/create-skill.png 650w,
-/static/a0f0aaab7f50ca98638cc9c210b8ddf2/e548f/create-skill.png 975w,
-/static/a0f0aaab7f50ca98638cc9c210b8ddf2/d93d9/create-skill.png 1243w"
-        sizes="(max-width: 650px) 100vw, 650px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
+<img alt="Alexa Create Skill" loading="lazy" decoding="async" fetchpriority="auto" width="1243" height="219" src="/_astro/create-skill.IqDQok5V_Z2rPTI8.webp" ></p>
 <p>Fill out the information,</p>
 <ul>
 <li>Skill Name: Number Fact</li>
 <li>Skill Model: Custom</li>
 <li>Skill Language: English(U.S.)</li>
 </ul>
-<p>Click, Create skill, and you'll see a page similar to this.</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 650px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/181f6a055addee662c25ded6c3ab72e5/01a87/skill-home.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 52.760736196319016%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAsTAAALEwEAmpwYAAACQklEQVR42lWQ2WsTURTG50FsgtQFodmqVsWqSVptgq1VcalKwO3JPgiC+if0wSJUpAVRQWvFqG0nTpNJQ7Vaq3+HNmrBmsS0oGRpFiczk8y9s08804DQj8Nl5lx+5/vuIVr2H7cdONa80291HbY4vFaHt3E22TwWu2djixvKYvc22T1WZ8eWXb5Nrs7mHf6tbd27D50lJl9MUBMhOjRFvw6PU7HIzDw1PReemafffIy+/UTFPpD0u2fj4SA5HSSjzyej8PGKipH07FRsjhhaZO8t4bs/0P0ESmZW08lEKplaWU7nsplsNpPP5xiGwRjJkqwqiqoquq7X12QYBjH6Jfv4c3Y0vvo+p9weebLZ4Wndd8S5x29v63Lt9W1zuAcGhyVJKpXKHMezLCcICGEMpyhJhIaq9bquqDIMe/SUtHZf7Qpc7zl5yXfiQm/gWrsvMDQylvyZAswwdFVVG87AixgTfxkWixJSVGgNPwxu2O5tdZ92tvdCuQ6esto6B+48SP9aZpgKkBBBlmUIL4pgLBE8X4U80AQ4FJk92td//sqtvos3oM5dvtlzpn/sZSSxlARY0+DVpjRNQwgBT+Rz+WKpDK8HGC5gnq4b9fX6Gl/kOO4/CcmR+XBsOkNLNQxBqzM1/LsisAIWRYwawhjGxRe+Qzpz1+bCVeCBNJ3L5TL8i5IsykqRq62U+D9MtSZKimwKSLiNL3wD5wYG4WFzgiCYzoVCkWUroBrPF9hqusBmGB6813KZ48EMTghrrJeu6/8ArCfrC8haAxwAAAAASUVORK5CYII='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Alexa Home"
-        title=""
-        src="/static/181f6a055addee662c25ded6c3ab72e5/a6d36/skill-home.png"
-        srcset="/static/181f6a055addee662c25ded6c3ab72e5/222b7/skill-home.png 163w,
-/static/181f6a055addee662c25ded6c3ab72e5/ff46a/skill-home.png 325w,
-/static/181f6a055addee662c25ded6c3ab72e5/a6d36/skill-home.png 650w,
-/static/181f6a055addee662c25ded6c3ab72e5/e548f/skill-home.png 975w,
-/static/181f6a055addee662c25ded6c3ab72e5/01a87/skill-home.png 1288w"
-        sizes="(max-width: 650px) 100vw, 650px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
+<p>Click, Create skill, and you’ll see a page similar to this.</p>
+<p><img alt="Alexa Home" loading="lazy" decoding="async" fetchpriority="auto" width="1288" height="676" src="/_astro/skill-home.CAv64IiX_ZIWMJv.webp" ></p>
 <p>Now click Invocation in the left-hand navigation panel, and set the Invocation Name. Invocation Name is what your user will need to say to start the skill. As the skill is number facts, setting the Invocation Name to Number Facts, Click on Save Model and move to JSON Editor for the Interaction Model.</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 500px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/c152942225dc482700a316287b5e1fa8/0b533/skill-invocation.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 26.380368098159508%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAFCAIAAADKYVtkAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAcklEQVR42o2PSw4DIQhA5/5HnYmCaLSUj8Xpot3Y9IUQAnkBDhFBACrUWkVEWpQomNnd508OVYGQa0AAGbEEKec+hqr6niWb+YO5ENVWex/RtXsWWc128RQxs5Atlp7XlXKKa9fszd78yLH9+zf/mznnC0LmJeAd864rAAAAAElFTkSuQmCC'); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Skill Invocation"
-        title=""
-        src="/static/c152942225dc482700a316287b5e1fa8/0b533/skill-invocation.png"
-        srcset="/static/c152942225dc482700a316287b5e1fa8/222b7/skill-invocation.png 163w,
-/static/c152942225dc482700a316287b5e1fa8/ff46a/skill-invocation.png 325w,
-/static/c152942225dc482700a316287b5e1fa8/0b533/skill-invocation.png 500w"
-        sizes="(max-width: 500px) 100vw, 500px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
+<p><img alt="Skill Invocation" loading="lazy" decoding="async" fetchpriority="auto" width="500" height="132" src="/_astro/skill-invocation.FxQJzwp8_2tHYxO.webp" ></p>
 <p>This is now the core of the skill, Here we define,</p>
 <ul>
 <li>an Intent Schema</li>
 <li>Custom Slot Types</li>
 <li>Sample Utterances</li>
 </ul>
-<h3>Intent Schema</h3>
-<p>These are the "intents" of the skill, which define the "intent" or purpose of something the user says to the skill. So we may have a <code>GetNewFactIntent</code> intent, which signifies that the user wants to know a fact. They are defined in this format:</p>
-<deckgo-highlight-code language="json"  >
-          <code slot="code">{
-  &quot;intents&quot;: [
-    {
-      &quot;name&quot;: &quot;AMAZON.CancelIntent&quot;
-    },
-    {
-      &quot;name&quot;: &quot;AMAZON.HelpIntent&quot;
-    },
-    {
-      &quot;name&quot;: &quot;AMAZON.StopIntent&quot;
-    },
-    {
-      &quot;name&quot;: &quot;AMAZON.FallbackIntent&quot;
-    },
-    {
-      &quot;name&quot;: &quot;GetNewFactIntent&quot;
-    }
-  ]
-}</code>
-        </deckgo-highlight-code>
-<p>The AMAZON.HelpIntent is a default Amazon intent that you can use to handle any <strong>Help</strong> type questions. Likewise, AMAZON.StopIntent is an inbuilt intent to handle "stop" intents.</p>
-<h3>Custom Slot Types</h3>
-<p>Here we give examples of "utterances" - what the user may say for each intent. Each utterance goes on its own line and starts with the intent it is associated with e.g.</p>
+<h3 id="intent-schema">Intent Schema</h3>
+<p>These are the “intents” of the skill, which define the “intent” or purpose of something the user says to the skill. So we may have a <code>GetNewFactIntent</code> intent, which signifies that the user wants to know a fact. They are defined in this format:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "intents"</span><span style="color:#E1E4E8">: [</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#79B8FF">      "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"AMAZON.CancelIntent"</span></span>
+<span class="line"><span style="color:#E1E4E8">    },</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#79B8FF">      "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"AMAZON.HelpIntent"</span></span>
+<span class="line"><span style="color:#E1E4E8">    },</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#79B8FF">      "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"AMAZON.StopIntent"</span></span>
+<span class="line"><span style="color:#E1E4E8">    },</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#79B8FF">      "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"AMAZON.FallbackIntent"</span></span>
+<span class="line"><span style="color:#E1E4E8">    },</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#79B8FF">      "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"GetNewFactIntent"</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#E1E4E8">  ]</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<p>The AMAZON.HelpIntent is a default Amazon intent that you can use to handle any <strong>Help</strong> type questions. Likewise, AMAZON.StopIntent is an inbuilt intent to handle “stop” intents.</p>
+<h3 id="custom-slot-types">Custom Slot Types</h3>
+<p>Here we give examples of “utterances” - what the user may say for each intent. Each utterance goes on its own line and starts with the intent it is associated with e.g.</p>
 <blockquote>
 <p>a fact</p>
 </blockquote>
 <p>For each intent, we list the maximum possible ways that users may say it:</p>
 <blockquote>
-<p>"a fact",<br>
-"a number fact",<br>
-"tell me a fact",<br>
-"tell me a number fact",<br>
-"give me a fact",<br>
-"give me a number fact",<br>
-"give me some number information"</p>
+<p>“a fact”,<br>
+“a number fact”,<br>
+“tell me a fact”,<br>
+“tell me a number fact”,<br>
+“give me a fact”,<br>
+“give me a number fact”,<br>
+“give me some number information”</p>
 </blockquote>
-<p>We put all this in the JSON Editor and hit Save Model, and then Build Model. Your JSON should look similar to this. You'll see a message like:</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 474px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/01be42e651b2d92eafefed32d739cd71/5595f/build-progress.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 54.601226993865026%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAsTAAALEwEAmpwYAAABrElEQVR42l2OaY7TQBCFfSXE8eAQnIFLIPGPP4hFQCaZJDMTO068tNfY7t1LVzdlm2GkkT49vVddS3ujdb11A7ge7DB7O7rZ6xfcs2J9RhvAziiOvQMzbz8331pzJWR7vmwDJCSUC+coWAqOrViMrjWzIUzmXF2T1Es0vNuJRwGdHjImEZxESqELoUup0WBrzmWtR2oc0o7ArQuj2FPgwDlpXUqFn5WXqillT6hYBv5BmMBKpYZ1uJss/ivCywLmzMF1w1TLvu0nXKTsvO4Vws5t/2FS4uWBGS2gZ6A5qtF0UtQoBv2iGrVbKmtcKhorQivvro3ffPzwpTg95cF3f/Mr3P0M7jbR8c/1sIkOqL8v+x/+JqBpATSbmgK6kBG/i3kvvLOs3n/9tKVJpqqQZZcVjkoika8xpCSSRdrXia4QMtzysaWKey1w7dQN2KmJ79PTIQ/2xEc95udd8rTPfIzo78kJeSjDhyLE4cJ083A10Xioc9M+3q7H8rzujlUZIbJAk/QV3oxUgeATKn4emYc7I2vDb4bXE6sn2hjewBxRGxCv4mIEdqJpWfcXalZmsvRLc/MAAAAASUVORK5CYII='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Build Progress"
-        title=""
-        src="/static/01be42e651b2d92eafefed32d739cd71/5595f/build-progress.png"
-        srcset="/static/01be42e651b2d92eafefed32d739cd71/222b7/build-progress.png 163w,
-/static/01be42e651b2d92eafefed32d739cd71/ff46a/build-progress.png 325w,
-/static/01be42e651b2d92eafefed32d739cd71/5595f/build-progress.png 474w"
-        sizes="(max-width: 474px) 100vw, 474px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
+<p>We put all this in the JSON Editor and hit Save Model, and then Build Model. Your JSON should look similar to this. You’ll see a message like:</p>
+<p><img alt="Build Progress" loading="lazy" decoding="async" fetchpriority="auto" width="474" height="260" src="/_astro/build-progress.DqFbSd5y_ZxMqdN.webp" ></p>
 <p>then</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 472px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/1e96c6fe6a104b6f22a1d40bc146825d/3c5de/build-success.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 31.901840490797547%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAGCAIAAABM9SnKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA+klEQVR42mWOSU7EMBREcxzuyo4DcAmOwIINEqIDPaUz4cR2nMRz2klsIpyhe4P0VKpfUn1V0P32ISuLnjY9L1WNrm1lGNQN6Tl1qrVyY/VOrWFlqBq6oB7kw/Pj0+4VSvR2/tgVp09weI/DiAEyCWwZmqFesZuN18KQU5uJUQfCdS95GIoCD22ucCqg50dXmUKphDErco0ziXzoPeiIf4eXR7xXc1lNmk06EeUeRkccn5vsG8WHKjmSdI/jVb9gdGEAjXQt+yFbGQwNthQMLDVtYtpypOiOXRgpHJflN7aydJ0/asvBwBPDL4bDkddOEMvJf71RWc6u4g/0m0rvgULzIwAAAABJRU5ErkJggg=='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Build Success"
-        title=""
-        src="/static/1e96c6fe6a104b6f22a1d40bc146825d/3c5de/build-success.png"
-        srcset="/static/1e96c6fe6a104b6f22a1d40bc146825d/222b7/build-success.png 163w,
-/static/1e96c6fe6a104b6f22a1d40bc146825d/ff46a/build-success.png 325w,
-/static/1e96c6fe6a104b6f22a1d40bc146825d/3c5de/build-success.png 472w"
-        sizes="(max-width: 472px) 100vw, 472px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
-<p>Now, it's time to set the endpoint, Click on <code>Endpoint</code> button in the left navigation bar. This where we specify where the Intent information goes when the user asks a question. The options are:</p>
+<p><img alt="Build Success" loading="lazy" decoding="async" fetchpriority="auto" width="472" height="151" src="/_astro/build-success.T0iaNq16_1QNE7a.webp" ></p>
+<p>Now, it’s time to set the endpoint, Click on <code>Endpoint</code> button in the left navigation bar. This where we specify where the Intent information goes when the user asks a question. The options are:</p>
 <ul>
 <li>AWS Lambda - a Lambda endpoint</li>
 <li>HTTPS - your own endpoint</li>
 </ul>
-<p>We'll be using AWS Lambda here.</p>
-<h2>AWS Lambda</h2>
-<p>If you haven't used AWS Lambda before, it's a service that allows you to host code with its own endpoint, without a server. More info here. Have you heard of Serverless apps?</p>
-<p>Go to <a href="https://aws.amazon.com/" target="_blank" rel="nofollow">Amazon Web Services</a> and sign in the portal, and go to Lambda service.</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 650px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/6b48cd6b5f8d1e9498c390cc1d5dc61a/d7e70/aws-home.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 52.760736196319016%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAsTAAALEwEAmpwYAAABh0lEQVR42nVS2W7bMBDUT7doUsdJEwRx4/ah/5hYsmyRy3O5pCh3aBeB+5DFgAKP2eGM2D2//Fo9vK4ft3eP26fNn9WP15v1y9fvz9f4ctvw7W6zetje3v8Ebtab+6ffnQ9sfZRcTp/UsrQx+GCMK3O9Wl+6SRmlbZISOSeZJddr5FJDzJFlUtQP4zCMh6MiG0IqSXIXI1oSxyiSlovK/zXPs0jjWxfIWK2NC4mbTOmsdVrrUj69NsgQcT7uD9Ou3w/4KILRRg4hEFFCMWNYzuq11o9boC/IZV4SXMzNiOQ5AVK6fhyP2tggmPSaDtpZz4jDO3+YiDyHBGaF1b4flDYhJoeQU27KxjmDCXoup8AMQ7bNFh8NtVMZF8DecdK7/RE6CgJHZaxvyopoIhtTwaEQPOLwnHM9KTNOZEA+265oQ46xF2MC/innnCUlOVfOhZmRQm5VPtZFCtTe3vu33fjej8N+JONhpnPOK6VBQEZQKAVAwBW4rHguSOjylmxIyBm/jQUplr+9cGF1WCn5bAAAAABJRU5ErkJggg=='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="AWS Home"
-        title=""
-        src="/static/6b48cd6b5f8d1e9498c390cc1d5dc61a/a6d36/aws-home.png"
-        srcset="/static/6b48cd6b5f8d1e9498c390cc1d5dc61a/222b7/aws-home.png 163w,
-/static/6b48cd6b5f8d1e9498c390cc1d5dc61a/ff46a/aws-home.png 325w,
-/static/6b48cd6b5f8d1e9498c390cc1d5dc61a/a6d36/aws-home.png 650w,
-/static/6b48cd6b5f8d1e9498c390cc1d5dc61a/e548f/aws-home.png 975w,
-/static/6b48cd6b5f8d1e9498c390cc1d5dc61a/d7e70/aws-home.png 1286w"
-        sizes="(max-width: 650px) 100vw, 650px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
+<p>We’ll be using AWS Lambda here.</p>
+<h2 id="aws-lambda">AWS Lambda</h2>
+<p>If you haven’t used AWS Lambda before, it’s a service that allows you to host code with its own endpoint, without a server. More info here. Have you heard of Serverless apps?</p>
+<p>Go to <a href="https://aws.amazon.com/" target="_blank" rel="nofollow noopener noreferrer">Amazon Web Services</a> and sign in the portal, and go to Lambda service.</p>
+<p><img alt="AWS Home" loading="lazy" decoding="async" fetchpriority="auto" width="1286" height="676" src="/_astro/aws-home.DDFkN8On_2lFyrB.webp" ></p>
 <p>Once on the Lambda home page, click on the orange button to create the Lambda function.</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 169px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/585589779e8ee15c19811eba45085e23/d23e3/create-lambda.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 34.355828220858896%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAHCAIAAACHqfpvAAAACXBIWXMAAAsTAAALEwEAmpwYAAABQElEQVR42pWNPUtCYRiGHwmTqMYowgoa+g3NQTQ3JLRYmnU0U1pCsoim0spAg4aghHKItqY0+6APc80hCLWhoqkp3o/zvO/xeDrn/APh4uG+L3i4AaXEpoFGi+g6CgGSE1F/EdVHUX2y+ChbtV6ypV0tUxK1Z9uXRa0k3u/Fz5vUGiC+KzTqokGgS04Wbid+IAGgisO8LOIkAQedA7oANAR0Hqy82Eb9wDPjUjdAfFXocgcJAk+O4rEHT714NovnETUzhidTeBHCrBePJjGnYNaDuRkW7yc+4AcT9vNnhSou6jN3unisl8XdbGOYrbrZSg+LdvPNERYfYrE+E742wNcHabiTTANP2cvy7xcfDvEujTf7amFHzSfV/DbmE3i9i8WUerVlZssXTJ8wwds0FvfE66VsNEFqmjSMltF1KeU/bb0+9agGLZgAAAAASUVORK5CYII='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Create Lambda"
-        title=""
-        src="/static/585589779e8ee15c19811eba45085e23/d23e3/create-lambda.png"
-        srcset="/static/585589779e8ee15c19811eba45085e23/222b7/create-lambda.png 163w,
-/static/585589779e8ee15c19811eba45085e23/d23e3/create-lambda.png 169w"
-        sizes="(max-width: 169px) 100vw, 169px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
+<p><img alt="Create Lambda" loading="lazy" decoding="async" fetchpriority="auto" width="169" height="58" src="/_astro/create-lambda.5brJSy-6_1p7wc.webp" ></p>
 <p>Choose <code>Author from Scratch</code>, and then name your function in camelCase, for me, <strong>numberFactFunction</strong>.
-Choose, RunTime as Node.js 8.10, and in the Role dropdown, choose, <strong>Create a Custom Role</strong>. This will open a new window in that click on Allow. Read more about IAM Roles <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html" target="_blank" rel="nofollow">here</a>.</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 650px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/9a494351ab69ec708534bd047bb0557a/ffaa5/custom-role.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 52.14723926380368%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAKCAIAAAA7N+mxAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAuElEQVR42p2QQQ6CMBBFe/8zGAlBCzSAiAdhqQdggRtCWwpE2qkDxMQNpvLy0qTN/GZmiB/ERy84ePTohyiNMxpfzlEW0PQUohll+WrI8jgp0CgpWHoL2ZVYawHMfICBD3izM7C4CVFK1fVTqR6jWhut9TRNr283wDIyDH1VVU3TSCl52woh8BXcmNvmnAuJKYFfdF1njLFuECwdxwHRSwYArDPEZTG/w3+D/Zl15t0Q2EX5aMs7fwMQCzytvHwp5QAAAABJRU5ErkJggg=='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Custom Roles"
-        title=""
-        src="/static/9a494351ab69ec708534bd047bb0557a/a6d36/custom-role.png"
-        srcset="/static/9a494351ab69ec708534bd047bb0557a/222b7/custom-role.png 163w,
-/static/9a494351ab69ec708534bd047bb0557a/ff46a/custom-role.png 325w,
-/static/9a494351ab69ec708534bd047bb0557a/a6d36/custom-role.png 650w,
-/static/9a494351ab69ec708534bd047bb0557a/e548f/custom-role.png 975w,
-/static/9a494351ab69ec708534bd047bb0557a/ffaa5/custom-role.png 1299w"
-        sizes="(max-width: 650px) 100vw, 650px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
+Choose, RunTime as Node.js 8.10, and in the Role dropdown, choose, <strong>Create a Custom Role</strong>. This will open a new window in that click on Allow. Read more about IAM Roles <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html" target="_blank" rel="nofollow noopener noreferrer">here</a>.</p>
+<p><img alt="Custom Roles" loading="lazy" decoding="async" fetchpriority="auto" width="1299" height="677" src="/_astro/custom-role.i9iVLZ8t_Z11AsXp.webp" ></p>
 <p>Then on the back on Lambda Page, select <strong>lambda_basic_execution</strong> in the Existing Role and click <code>Create Function</code>.</p>
 <p>Now, we need to add trigger, for we are developing Alexa Skill Kit, click on Alexa Skill Kit in the left navigation.</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 650px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/d3876c69e81bf2726d7333f28d63f2a8/75a80/trigger.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 31.901840490797547%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAGCAIAAABM9SnKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA50lEQVR42k2PwW4DMQhE9/+/rlIPPVZtcki88a7BYIOxvSFbqe3oCRkEo/GCmENYVZtLVc2s/cm7fuJTa9r+S0QWQLyFUEV8ARJIqYfNqX202Yk03okqITXxfo42nO5o98nCpWDOoupO25b2rJmFWKQdhLjdLhswAOy4qS9VlSIvI5seZEHPnfNxHHOOmPjtAu9f4eMar6Br7aF2oGZi3+Ezxvh4xHVdAdBjuv1CzJlojDHny4yQ084JeN+pkEj1z9loPSdOGxaqDmNxpOjike4h0Hn/ilSbVTWv0s5qPwiLFv1tzZ9Fn6VTWgD3qLG/AAAAAElFTkSuQmCC'); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Trigger"
-        title=""
-        src="/static/d3876c69e81bf2726d7333f28d63f2a8/a6d36/trigger.png"
-        srcset="/static/d3876c69e81bf2726d7333f28d63f2a8/222b7/trigger.png 163w,
-/static/d3876c69e81bf2726d7333f28d63f2a8/ff46a/trigger.png 325w,
-/static/d3876c69e81bf2726d7333f28d63f2a8/a6d36/trigger.png 650w,
-/static/d3876c69e81bf2726d7333f28d63f2a8/e548f/trigger.png 975w,
-/static/d3876c69e81bf2726d7333f28d63f2a8/75a80/trigger.png 1134w"
-        sizes="(max-width: 650px) 100vw, 650px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
-<p>In Configure trigger, copy the Skill ID from the Developer Console, and paste it here, and click on Add. Skill ID will be in the form <strong>amzn1.ask.skill......</strong> After this is done, click on the numberFactFunction where we added the trigger, this will show the Function Code at the bottom.</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 650px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/9e4f57452be38b13ef3153540f1e8f08/dcccd/function-code.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 49.69325153374233%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAKCAIAAAA7N+mxAAAACXBIWXMAAAsTAAALEwEAmpwYAAABTElEQVR42l1R2Y6YMAzk/3+xDxWqtkBCyOnEuTtAu9rtaGSckY3jySKkXNe1PuDEJZda6l/W2lrvpTV8S0U0xm7bvu/Hy8U6dyrFOedStDYp8qij5dbrIOO2nz9WYddNbYps6hBnn7PNWW8ugYIPHmOY2WjnQuGYcmRUZGJzqSvk08aP61SOmDhRyimPNnrpi3MuxTjn7L0TpVW6X/v5W2pcE0ofvebSuX7IVUpxnuo4hFI63QvWxXlnrb3L5sDC0ZO3IbjojU/EhXGliiHkorkslHt4YPKxpLIYa6WUFCNMiZQ4ZjCDCSyoyA/hJZTC5R/r3Qy39uNQ2qCfCCHFBPCdfMOtflfiAoeFEIFiH6P3BtTHPOQvX+A18CL/iYsPQRuDBnj2RPyiX5dG9esi1kGSmNVlPgvGGBAX7704APEJHIwx+gvMg6/Ht+EPkpk/a1M0YrcAAAAASUVORK5CYII='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Function code"
-        title=""
-        src="/static/9e4f57452be38b13ef3153540f1e8f08/a6d36/function-code.png"
-        srcset="/static/9e4f57452be38b13ef3153540f1e8f08/222b7/function-code.png 163w,
-/static/9e4f57452be38b13ef3153540f1e8f08/ff46a/function-code.png 325w,
-/static/9e4f57452be38b13ef3153540f1e8f08/a6d36/function-code.png 650w,
-/static/9e4f57452be38b13ef3153540f1e8f08/e548f/function-code.png 975w,
-/static/9e4f57452be38b13ef3153540f1e8f08/dcccd/function-code.png 1127w"
-        sizes="(max-width: 650px) 100vw, 650px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
-<p>Add the <code>index.js</code> code from <a href="https://gist.github.com/mishal23/4499d20a24e3e5ce6f5db11bd02277a9" target="_blank" rel="nofollow">here</a>, also add the <code>AlexaSkill.js</code> from the same link in the function code by creating a new file.</p>
+<p><img alt="Trigger" loading="lazy" decoding="async" fetchpriority="auto" width="1134" height="364" src="/_astro/trigger.BBHd5U3y_Z1cQjf6.webp" ></p>
+<p>In Configure trigger, copy the Skill ID from the Developer Console, and paste it here, and click on Add. Skill ID will be in the form <strong>amzn1.ask.skill…</strong> After this is done, click on the numberFactFunction where we added the trigger, this will show the Function Code at the bottom.</p>
+<p><img alt="Function code" loading="lazy" decoding="async" fetchpriority="auto" width="1127" height="557" src="/_astro/function-code.GMQNyPWN_Z24UhbA.webp" ></p>
+<p>Add the <code>index.js</code> code from <a href="https://gist.github.com/mishal23/4499d20a24e3e5ce6f5db11bd02277a9" target="_blank" rel="nofollow noopener noreferrer">here</a>, also add the <code>AlexaSkill.js</code> from the same link in the function code by creating a new file.</p>
 <p>File <code>AlexaSkill.js</code> has specific event handlers. It specifies the output, prompt, and speech. The Index.js file lets you customize to meet the needs of your skill. Click on Save.</p>
-<p>From the right-top of the page, copy the ARN value, it's of the form <code>arn:aws:lambda:region:function:nameOfFunction</code>. Go to Amazon Developer Console, Select your skill, and click on the endpoint in the left navigation bar. Select AWS Lambda ARN and paste the ARN code copied in the default region input box. Click on Save Endpoints. And you'll see a popup similar to the below image saying Skill Manifest Saved Successfully.</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 452px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/009ef94c3ab181444a522ff4b1229bd8/fcb94/skill-save.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 28.834355828220858%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAGCAIAAABM9SnKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABE0lEQVR42jWPa26DMBCEOUIPXKl36F2q3qAVP5ISCoRgQiDgJy9jwE1qo3RRUunTesbyzsgO6jHTHdMt0w2dGzyKSnGwZFotAFpc+saozqjWqs6OQP0rezs5T68vbzgq2sJFu026cw+eV4RfReQmnl/F2zzcnsKP/Sau8/qmmO2p6cUyBBRhXTvPn+++rPi1OylajAA7DQRmPtJcPSwIoJzFeeaVFtVPvUYY6eibbheVSRwSFNFjxI4BRjBDivzysOdZgJN1EhSQNBZZSNJsINzKdbm6tszKY19+4+Q8MYgvtShnXkwAWA5AFXTmA4XafGQEVu7NcAD40pxnwYyE/0DqGrwMwoL+t/Zu13t4T00njPwDWoFFbgsxyzEAAAAASUVORK5CYII='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Skill save"
-        title=""
-        src="/static/009ef94c3ab181444a522ff4b1229bd8/fcb94/skill-save.png"
-        srcset="/static/009ef94c3ab181444a522ff4b1229bd8/222b7/skill-save.png 163w,
-/static/009ef94c3ab181444a522ff4b1229bd8/ff46a/skill-save.png 325w,
-/static/009ef94c3ab181444a522ff4b1229bd8/fcb94/skill-save.png 452w"
-        sizes="(max-width: 452px) 100vw, 452px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
+<p>From the right-top of the page, copy the ARN value, it’s of the form <code>arn:aws:lambda:region:function:nameOfFunction</code>. Go to Amazon Developer Console, Select your skill, and click on the endpoint in the left navigation bar. Select AWS Lambda ARN and paste the ARN code copied in the default region input box. Click on Save Endpoints. And you’ll see a popup similar to the below image saying Skill Manifest Saved Successfully.</p>
+<p><img alt="Skill save" loading="lazy" decoding="async" fetchpriority="auto" width="452" height="129" src="/_astro/skill-save.DpJdx_l5_glkGF.webp" ></p>
 <p>In the top navigation bar, click on the Test tab. If the test is disabled, enable it and either speak or type the Open Invocation Name, for this skill, <code>Open Number Facts</code>, and watch Alexa speaking the fact. :D</p>
-<p><span
-      class="gatsby-resp-image-wrapper"
-      style="position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 650px; "
-    >
-      <a
-    class="gatsby-resp-image-link"
-    href="/static/199e1af365fc8e646d484ed9b2c934cf/3c492/test-skill.png"
-    style="display: block"
-    target="_blank"
-    rel="noopener"
-  >
-    <span
-    class="gatsby-resp-image-background-image"
-    style="padding-bottom: 49.69325153374233%; position: relative; bottom: 0; left: 0; background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAKCAIAAAA7N+mxAAAACXBIWXMAAAsTAAALEwEAmpwYAAAB+klEQVR42k3QTU8TQRgH8P0EqIUY46lUPOhBDhTlhnLw7MGv4PchMWlS0S273bZACxFLOJrowSgxejAUBbq77W6p3d3Z2d152ZcZWkcu9Mlvksk/eTLzPNLtR2v5xaf5xWdzC49vzRdzheVcoThbWBZ3YWa+eDO/dCO/NHNl7v7K7MKT3L2VOw9W7z5cldblrdKG+rqslN5WZa2p1Fslpbm+oWm1nYrSaGyqZbleeadqstpQa1VZ2dEarfr27nZLrTUliCkIojRJCEacZZQQxjLAJ1Wby32mWmzTvlQsJqg2Vyxesfkbi+87Y5syyXFdxwNhGEYIY0LEEYYk29JR7T/c0JFQM3DdwFoXyWdR+U/43qJnXiRxzidXRSlt7e7v7X0YOS4Vv8iSyXTxbMzS6SBNU8lL2Ktv8MUn7+Vnd+3AeH5ongCCw2AAoDkEwEeCD4kLoOP7luePvDBEJMI0jhMpYfzj37Rtx4cXcXuQti9SEGcBhBAh0e/7GDjYG2Hgh4RSgJA9gBAQFMWExJJ4fTIZTxPJyPE8GAwBDDC+2kTsAt+HcBQE1gj4HkKIivx65uvpOAc+TNLEiSIXogDQAMQwQCSmSZYJjDPGL7Msk8xev2/Z08xe79fxyXlX/975/fVn5+hL58fR6XHn9FzXTbNnmD3dMIWubvwD35jj09Rlfg0AAAAASUVORK5CYII='); background-size: cover; display: block;"
-  ></span>
-  <img
-        class="gatsby-resp-image-image"
-        alt="Skill Test"
-        title=""
-        src="/static/199e1af365fc8e646d484ed9b2c934cf/a6d36/test-skill.png"
-        srcset="/static/199e1af365fc8e646d484ed9b2c934cf/222b7/test-skill.png 163w,
-/static/199e1af365fc8e646d484ed9b2c934cf/ff46a/test-skill.png 325w,
-/static/199e1af365fc8e646d484ed9b2c934cf/a6d36/test-skill.png 650w,
-/static/199e1af365fc8e646d484ed9b2c934cf/e548f/test-skill.png 975w,
-/static/199e1af365fc8e646d484ed9b2c934cf/3c492/test-skill.png 1300w"
-        sizes="(max-width: 650px) 100vw, 650px"
-        style="width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;"
-        loading="lazy"
-        decoding="async"
-      />
-  </a>
-    </span></p>
+<p><img alt="Skill Test" loading="lazy" decoding="async" fetchpriority="auto" width="1300" height="649" src="/_astro/test-skill.BlxXOkyS_121qIp.webp" ></p>
 <p>Enter the distribution and Certification details as required, and submit the skill for certification. It takes a few days to hear back from the Amazon Developer Team. If your skill is approved, then everything works, and all of the information is agreeing to their standards. Your skill will be certified and published and available for others to use. If not, you will receive feedback and suggestions on what you need to to to resolve any issues so you can re-submit.</p>
-<p>If your skill is unique across the Alexa skills present, you'll also receive the limited edition T-Shirt.</p>
-<p>I hope you learned how to build skills. If you develop more, you'll have more familiarity with JavaScript and Node.js. It's very different to create something that is voice-activated by an end-user compared to reading on a screen—hoping to see more Alexa developers feel free to contact if there is an issue developing a skill.</p></div><div class="tags"><ul class="flat"><li><a href="/tags/software/">software</a></li></ul></div><span class="disqus-comment-count" data-disqus-identifier="https://mishal.dev/*" data-disqus-url="https://mishal.dev/*">...</span><div id="disqus_thread"></div></div></div></section><footer class="footer">Made with <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" color="red" style="color:red" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"></path></svg> by <a href="/">Mishal Shah</a><ul class="social"><li><a href="mailto:shahmishal1998@gmail.com" target="_blank" rel="noopener noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" class="social-icons" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"></path></svg></a></li><li><a href="https://github.com/mishal23" target="_blank" rel="noopener noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 496 512" class="social-icons" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg></a></li><li><a href="https://www.linkedin.com/in/mishal23/" target="_blank" rel="noopener noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="social-icons" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg></a></li><li><a href="https://twitter.com/1998Mishal" target="_blank" rel="noopener noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" class="social-icons" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"></path></svg></a></li><li><a href="https://t.me/mishal23" target="_blank" rel="noopener noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="social-icons" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z"></path></svg></a></li></ul></footer></div><div id="gatsby-announcer" style="position:absolute;top:0;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border:0" aria-live="assertive" aria-atomic="true"></div></div><script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-110715968-2"></script><script>
-      
-      
-      if(true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
+<p>If your skill is unique across the Alexa skills present, you’ll also receive the limited edition T-Shirt.</p>
+<p>I hope you learned how to build skills. If you develop more, you’ll have more familiarity with JavaScript and Node.js. It’s very different to create something that is voice-activated by an end-user compared to reading on a screen—hoping to see more Alexa developers feel free to contact if there is an issue developing a skill.</p> <div class="tags"><ul class="flat"><li><a href="/tags/software">software</a></li></ul></div> <div id="disqus_thread"></div> <script>(function(){const url = "https://mishal.dev/alexa-fact-skill";
+const identifier = "https://mishal.dev/alexa-fact-skill";
+const title = "Alexa Fact Skill";
+const shortname = "mishal23";
 
-        gtag('config', 'UA-110715968-2', {"send_page_view":false});
-      }
-      </script><script id="gatsby-script-loader">/*<![CDATA[*/window.pagePath="/alexa-fact-skill/";/*]]>*/</script><!-- slice-start id="_gatsby-scripts-1" -->
-          <script
-            id="gatsby-chunk-mapping"
-          >
-            window.___chunkMapping="{\"app\":[\"/app-33a1c3d93ac397c1ec43.js\"],\"component---cache-caches-gatsby-plugin-offline-app-shell-js\":[\"/component---cache-caches-gatsby-plugin-offline-app-shell-js-77a5baf7067fcbf0afaf.js\"],\"component---src-components-blog-post-js\":[\"/component---src-components-blog-post-js-acaa258b65b4c1a7e41d.js\"],\"component---src-components-tags-page-js\":[\"/component---src-components-tags-page-js-1fa6f3128e094587e886.js\"],\"component---src-pages-404-js\":[\"/component---src-pages-404-js-fafc881eaf7748f1a0c2.js\"],\"component---src-pages-contact-js\":[\"/component---src-pages-contact-js-e69eb90ef2cf2f7e4973.js\"],\"component---src-pages-index-js\":[\"/component---src-pages-index-js-1443e4a095ae97c01297.js\"],\"component---src-pages-newsletter-js\":[\"/component---src-pages-newsletter-js-b5eb7b65ac02521227b8.js\"],\"component---src-pages-tags-js\":[\"/component---src-pages-tags-js-bc860b4a859533039581.js\"]}";
-          </script>
-        <script>window.___webpackCompilationHash="a7684c7b23a490f284ce";</script><script src="/webpack-runtime-5cb28cb443c983c18751.js" async></script><script src="/framework-60293074edda326fe89d.js" async></script><script src="/app-33a1c3d93ac397c1ec43.js" async></script><!-- slice-end id="_gatsby-scripts-1" --></body></html>
+  window.disqus_config = function () {
+    this.page.url = url
+    this.page.identifier = identifier
+    this.page.title = title
+  }
+  ;(function () {
+    var d = document,
+      s = d.createElement("script")
+    s.src = "https://" + shortname + ".disqus.com/embed.js"
+    s.setAttribute("data-timestamp", String(+new Date()))
+    ;(d.head || d.body).appendChild(s)
+  })()
+})();</script> <noscript>
+Please enable JavaScript to view the  <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a> </noscript> </div> </div>  </section> <footer class="footer">
+Made with
+<svg class="heart-icon" viewBox="0 0 512 512" width="1em" height="1em" fill="red" aria-hidden="true"> <path d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"></path> </svg>
+by <a href="/">Mishal Shah</a> <ul class="social"> <li> <a href="mailto:shahmishal1998@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"> <svg class="social-icons" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor" aria-hidden="true"> <path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"></path> </svg> </a> </li> <li> <a href="https://github.com/mishal23" target="_blank" rel="noopener noreferrer" aria-label="GitHub"> <svg class="social-icons" viewBox="0 0 496 512" width="1em" height="1em" fill="currentColor" aria-hidden="true"> <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"></path> </svg> </a> </li> <li> <a href="https://www.linkedin.com/in/mishal23/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"> <svg class="social-icons" viewBox="0 0 448 512" width="1em" height="1em" fill="currentColor" aria-hidden="true"> <path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path> </svg> </a> </li> <li> <a href="https://twitter.com/1998Mishal" target="_blank" rel="noopener noreferrer" aria-label="Twitter"> <svg class="social-icons" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor" aria-hidden="true"> <path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"></path> </svg> </a> </li> <li> <a href="https://t.me/mishal23" target="_blank" rel="noopener noreferrer" aria-label="Telegram"> <svg class="social-icons" viewBox="0 0 448 512" width="1em" height="1em" fill="currentColor" aria-hidden="true"> <path d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z"></path> </svg> </a> </li> </ul> </footer> </body></html>
