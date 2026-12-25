@@ -31,7 +31,7 @@ const BlogList = () => {
     <>
       <div className="posts">
         {allMarkdownRemark.edges.map(({ node }) => (
-          <div className="post blurb" key={node.frontmatter.title}>
+          <div className="post blurb" key={node.fields.slug}>
             <div className="post-header">
               <div className="meta">
                 <div className="date">{node.frontmatter.date}</div>

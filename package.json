@@ -4,32 +4,39 @@
   "description": "Mishal's personal site built on the gatsby-starter-fresh theme -- gatsby starter blog with Fresh theme",
   "version": "0.1.0",
   "author": "Mishal Shah <shahmishal1998@gmail.com>",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "dependencies": {
     "@deckdeckgo/highlight-code": ">=1.1.4",
-    "gatsby": "^5.1.0",
+    "gatsby": "^5.13.0",
     "gatsby-plugin-disqus": "^1.2.6",
-    "gatsby-plugin-google-gtag": "^5.11.0",
     "gatsby-plugin-image": "^3.13.1",
-    "gatsby-plugin-manifest": "^5.10.0",
-    "gatsby-plugin-offline": "^6.10.0",
+    "gatsby-plugin-manifest": "^5.13.0",
+    "gatsby-plugin-offline": "^6.13.0",
     "gatsby-plugin-sharp": "^5.13.1",
-    "gatsby-plugin-sitemap": "^6.10.0",
+    "gatsby-plugin-sitemap": "^6.13.0",
     "gatsby-remark-external-links": "^0.0.4",
     "gatsby-remark-highlight-code": "^3.3.0",
-    "gatsby-remark-images": "^7.10.0",
-    "gatsby-source-filesystem": "^5.10.0",
-    "gatsby-transformer-remark": "^6.10.0",
+    "gatsby-remark-images": "^7.13.0",
+    "gatsby-source-filesystem": "^5.13.0",
+    "gatsby-transformer-remark": "^6.13.0",
     "gatsby-transformer-sharp": "^5.13.1",
-    "ink": "^4.2.0",
-    "prop-types": "^15.8.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-helmet": "^6.1.0",
-    "react-icons": "^4.8.0"
+    "react-icons": "^4.12.0"
   },
   "devDependencies": {
-    "gh-pages": "^2.2.0",
-    "prettier": "2.0.4"
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.4.8",
+    "@testing-library/react": "^16.0.0",
+    "babel-jest": "^29.7.0",
+    "babel-preset-gatsby": "^3.13.0",
+    "gh-pages": "^6.2.0",
+    "identity-obj-proxy": "^3.0.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "prettier": "^3.3.3"
   },
   "keywords": [
     "gatsby"
@@ -43,12 +50,10 @@
     "start": "npm run develop",
     "serve": "gatsby serve",
     "clean": "gatsby clean",
-    "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\"",
+    "test": "jest",
     "add-domain": "echo \"mishal.dev\" > public/CNAME",
     "deploy": "gh-pages -d public -b master",
-    "deploy-travis": "gh-pages -d public -b master -r https://$GH_TOKEN@github.com/mishal23/mishal23.github.io.git",
-    "deploy-sub": "gh-pages -d public",
-    "deploy-sub-travis": "gh-pages -d public"
+    "deploy-sub": "gh-pages -d public"
   },
   "repository": {
     "type": "git",

@@ -7,14 +7,15 @@ import Footer from "../components/footer"
 const IndexPage = () => {
   return (
     <>
-      <Seo title="mishal23" />
       <section className="container wrap">
-        <Default></Default>
-        <BlogList></BlogList>
+        <Default />
+        <BlogList />
       </section>
       <Footer />
     </>
   )
 }
+
+export const Head = () => <Seo title="mishal23" />
 
 export default IndexPage

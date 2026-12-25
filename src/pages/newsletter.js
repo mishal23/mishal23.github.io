@@ -3,11 +3,11 @@ import { Seo } from "../components/seo"
 import Default from "../components/default"
 import Post from "../components/post"
 import Newsletter from "../components/newsletter"
+import Footer from "../components/footer"
 
 const NewsletterPage = () => (
   <>
     <section className="container wrap">
-      <Seo title="Newsletter" />
       <Default />
       <Post title="Newsletter 📝">
         <Newsletter
@@ -16,7 +16,10 @@ const NewsletterPage = () => (
         />
       </Post>
     </section>
+    <Footer />
   </>
 )
+
+export const Head = () => <Seo title="Newsletter" />
 
 export default NewsletterPage

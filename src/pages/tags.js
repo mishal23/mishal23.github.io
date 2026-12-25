@@ -7,14 +7,15 @@ import Footer from "../components/footer"
 const AllTagsPage = () => {
   return (
     <>
-      <Seo title="mishal23" />
       <section className="container wrap">
-        <Default></Default>
-        <AllTagsList></AllTagsList>
+        <Default />
+        <AllTagsList />
       </section>
       <Footer />
     </>
   )
 }
+
+export const Head = () => <Seo title="Tags" />
 
 export default AllTagsPage

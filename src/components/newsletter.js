@@ -16,7 +16,9 @@ const Newsletter = ({ data }) => {
         action="https://buttondown.email/api/emails/embed-subscribe/mishal23"
         method="POST"
         target="popupwindow"
-        onsubmit="window.open('https://buttondown.email/mishal23', 'popupwindow')"
+        onSubmit={() => {
+          window.open("https://buttondown.email/mishal23", "popupwindow")
+        }}
       >
         <div className="newsletterform-item">
           <input

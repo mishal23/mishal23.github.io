@@ -3,10 +3,10 @@ import { Seo } from "../components/seo"
 import Default from "../components/default"
 import Post from "../components/post"
 import { Link } from "gatsby"
+import Footer from "../components/footer"
 
 const NotFoundPage = () => (
   <>
-    <Seo title="404: Page Not Found" />
     <section className="container wrap">
       <Default />
       <Post title="404 Page">
@@ -15,7 +15,10 @@ const NotFoundPage = () => (
         </p>
       </Post>
     </section>
+    <Footer />
   </>
 )
+
+export const Head = () => <Seo title="404: Page Not Found" />
 
 export default NotFoundPage

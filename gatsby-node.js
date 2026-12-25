@@ -1,10 +1,10 @@
 /**
  * Implement Gatsby's Node APIs in this file.
  *
- * See: https://www.gatsbyjs.org/docs/node-apis/
+ * See: https://www.gatsbyjs.com/docs/reference/config-files/gatsby-node/
  */
 
-// You can delete this file if you're not using it
+const path = require(`path`)
 const { createFilePath } = require(`gatsby-source-filesystem`)
 
 exports.onCreateNode = ({ node, actions, getNode }) => {
@@ -12,37 +12,22 @@ exports.onCreateNode = ({ node, actions, getNode }) => {
 
   if (node.internal.type === `MarkdownRemark`) {
     const value = createFilePath({ node, getNode })
-    const [month, day, year] = new Date(node.frontmatter.date)
-      .toLocaleDateString("en-EN", {
-        year: "numeric",
-        month: "2-digit",
-        day: "2-digit",
-      })
-      .split("/")
-    const slug = value.replace("/posts/", "").replace(/\/$/, "")
-    const url = `${slug}`
+    const slug = value.replace(`/posts/`, ``).replace(/\/$/, ``)
 
     createNodeField({
       name: `slug`,
       node,
-      value: url,
+      value: slug,
     })
   }
 }
 
-const path = require(`path`)
-
-// 1. This is called once the data layer is bootstrapped to let plugins create pages from data.
-exports.createPages = ({ graphql, actions }) => {
-  // 1.1 Getting the method to create pages
+exports.createPages = async ({ graphql, actions, reporter }) => {
   const { createPage } = actions
-  // 1.2 Tell which layout Gatsby should use to thse pages
   const blogLayout = path.resolve(`./src/components/blogPost.js`)
   const tagsPage = path.resolve(`./src/components/tagsPage.js`)
-  const blogListLayout = path.resolve(`./src/pages/index.js`)
 
-  // 2 Return the method with the query
-  return graphql(`
+  const result = await graphql(`
     query blogPosts {
       allMarkdownRemark(sort: { frontmatter: { date: DESC } }) {
         edges {
@@ -57,70 +42,49 @@ exports.createPages = ({ graphql, actions }) => {
               keywords
               tags
             }
-            html
           }
         }
       }
     }
-  `).then(result => {
-    // 2.1 Handle the errors
-    if (result.errors) {
-      console.error(result.errors)
-      // reject(result.errors)
+  `)
+
+  if (result.errors) {
+    reporter.panicOnBuild(
+      `There was an error loading your blog posts`,
+      result.errors
+    )
+    return
+  }
+
+  const posts = result.data.allMarkdownRemark.edges
+
+  const tags = new Set()
+  posts.forEach(post => {
+    const tagArray = post.node.frontmatter.tags
+    if (tagArray?.length > 0) {
+      tagArray.forEach(tag => {
+        tags.add(tag.trim())
+      })
     }
+  })
 
-    // 2.2 Our posts are here
-    const posts = result.data.allMarkdownRemark.edges
-    const postsPerPage = 5
-    const numPages = Math.ceil(posts.length / postsPerPage)
-
-    // Creating blog list with pagination
-    // Update: removing since pagination is not added currently
-    // Array.from({ length: numPages }).forEach((_, i) => {
-    //   createPage({
-    //     path: i === 0 ? `/` : `/page/${i + 1}`,
-    //     component: blogListLayout,
-    //     context: {
-    //       limit: postsPerPage,
-    //       skip: i * postsPerPage,
-    //       currentPage: i + 1,
-    //       numPages,
-    //     },
-    //   })
-    // })
-
-    // Unique list of tags
-    const tags = new Set()
-    posts.forEach(post => {
-      const tagArray = post.node.frontmatter.tags
-      if (tagArray?.length > 0) {
-        tagArray.forEach(tag => {
-          tags.add(tag.trim())
-        })
-      }
+  tags.forEach(tag => {
+    createPage({
+      path: `tags/${tag}`,
+      component: tagsPage,
+      context: {
+        tag,
+      },
     })
+  })
 
-    // Creating page for each tag
-    tags.forEach(tag => {
-      createPage({
-        path: "tags/" + tag,
-        component: tagsPage,
-        context: {
-          tag: tag,
-        },
-      })
-    })
-
-    // 3 Loop through all posts
-    posts.forEach((post, index) => {
-      // 3.1 Finally create posts
-      createPage({
-        path: post.node.fields.slug,
-        component: blogLayout,
-        context: {
-          slug: post.node.fields.slug,
-        },
-      })
+  posts.forEach(post => {
+    createPage({
+      path: post.node.fields.slug,
+      component: blogLayout,
+      context: {
+        slug: post.node.fields.slug,
+      },
     })
   })
 }

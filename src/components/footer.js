@@ -19,6 +19,7 @@ const Footer = () => {
             href="mailto:shahmishal1998@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="Email"
           >
             <FaEnvelope className="social-icons" />
           </a>
@@ -28,6 +29,7 @@ const Footer = () => {
             href="https://github.com/mishal23"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="GitHub"
           >
             <FaGithub className="social-icons" />
           </a>
@@ -37,6 +39,7 @@ const Footer = () => {
             href="https://www.linkedin.com/in/mishal23/"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="LinkedIn"
           >
             <FaLinkedin className="social-icons" />
           </a>
@@ -46,6 +49,7 @@ const Footer = () => {
             href="https://twitter.com/1998Mishal"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="Twitter"
           >
             <FaTwitter className="social-icons" />
           </a>
@@ -55,6 +59,7 @@ const Footer = () => {
             href="https://t.me/mishal23"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="Telegram"
           >
             <FaTelegramPlane className="social-icons" />
           </a>

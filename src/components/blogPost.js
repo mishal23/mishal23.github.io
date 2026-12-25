@@ -1,4 +1,4 @@
-import React from "react"
+import React, { useEffect } from "react"
 import { graphql } from "gatsby"
 import Default from "../components/default"
 import Post from "../components/post"
@@ -9,11 +9,13 @@ import { defineCustomElements as deckDeckGoHighlightElement } from "@deckdeckgo/
 import Footer from "./footer"
 import TagsList from "./tagsList"
 
-deckDeckGoHighlightElement()
-
 const BlogPost = ({ path, data }) => {
   const { markdownRemark } = data
   const { siteUrl } = useSiteMetadata()
+
+  useEffect(() => {
+    deckDeckGoHighlightElement()
+  }, [])
 
   let disqusConfig, disqusCommentCount, disqusCommentBox
   if (markdownRemark.frontmatter.blog) {
@@ -31,29 +33,30 @@ const BlogPost = ({ path, data }) => {
 
   return (
     <>
-      <>
-        <Seo
+      <section className="container wrap">
+        <Default />
+        <Post
           title={markdownRemark.frontmatter.title}
-          description={markdownRemark.frontmatter.description}
-          keywords={markdownRemark.frontmatter.keywords}
-        />
-        <section className="container wrap">
-          <Default></Default>
-          <Post
-            title={markdownRemark.frontmatter.title}
-            date={markdownRemark.frontmatter.date}
-          >
-            <div dangerouslySetInnerHTML={{ __html: markdownRemark.html }} />
-            <TagsList tags={markdownRemark.frontmatter.tags} />
-            {disqusCommentCount}
-            {disqusCommentBox}
-          </Post>
-        </section>
-        <Footer />
-      </>
+          date={markdownRemark.frontmatter.date}
+        >
+          <div dangerouslySetInnerHTML={{ __html: markdownRemark.html }} />
+          <TagsList tags={markdownRemark.frontmatter.tags} />
+          {disqusCommentCount}
+          {disqusCommentBox}
+        </Post>
+      </section>
+      <Footer />
     </>
   )
 }
+
+export const Head = ({ data }) => (
+  <Seo
+    title={data.markdownRemark.frontmatter.title}
+    description={data.markdownRemark.frontmatter.description}
+    keywords={data.markdownRemark.frontmatter.keywords}
+  />
+)
 
 export default BlogPost
 

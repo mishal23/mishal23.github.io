@@ -11,14 +11,13 @@ const TagsPage = ({ pageContext, data }) => {
 
   return (
     <>
-      <Seo title="mishal23" />
       <section className="container wrap">
-        <Default></Default>
-        <h2 class="tag-header">{tag}</h2>
-        <hr></hr>
+        <Default />
+        <h2 className="tag-header">{tag}</h2>
+        <hr />
         <div className="posts">
           {allMarkdownRemark.edges.map(({ node }) => (
-            <div className="post blurb" key={node.frontmatter.title}>
+            <div className="post blurb" key={node.fields.slug}>
               <div className="post-header">
                 <div className="meta">
                   <div className="date">{node.frontmatter.date}</div>
@@ -40,6 +39,10 @@ const TagsPage = ({ pageContext, data }) => {
     </>
   )
 }
+
+export const Head = ({ pageContext }) => (
+  <Seo title={`Tag: ${pageContext.tag}`} />
+)
 
 export default TagsPage
 
