@@ -1,0 +1,22 @@
+---
+interface Props {
+  tags?: string[] | null
+}
+
+const { tags } = Astro.props
+const cleanTags = (tags ?? []).map(t => t.trim()).filter(Boolean)
+---
+
+{
+  cleanTags.length > 0 && (
+    <div class="tags">
+      <ul class="flat">
+        {cleanTags.map(tagName => (
+          <li>
+            <a href={`/tags/${tagName}`}>{tagName}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}

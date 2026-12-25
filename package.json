@@ -1,60 +1,45 @@
 {
   "name": "mishal-portfolio",
   "private": true,
-  "description": "Mishal's personal site built on the gatsby-starter-fresh theme -- gatsby starter blog with Fresh theme",
-  "version": "0.1.0",
+  "type": "module",
+  "description": "Mishal's personal site built with Astro",
+  "version": "1.0.0",
   "author": "Mishal Shah <shahmishal1998@gmail.com>",
   "engines": {
     "node": ">=20.0.0"
   },
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "develop": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "serve": "astro preview",
+    "check": "astro check",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "format": "prettier --write \"**/*.{js,mjs,ts,astro,json,md,css}\"",
+    "deploy": "gh-pages -d dist -b master"
+  },
   "dependencies": {
-    "@deckdeckgo/highlight-code": ">=1.1.4",
-    "gatsby": "^5.13.0",
-    "gatsby-plugin-disqus": "^1.2.6",
-    "gatsby-plugin-image": "^3.13.1",
-    "gatsby-plugin-manifest": "^5.13.0",
-    "gatsby-plugin-offline": "^6.13.0",
-    "gatsby-plugin-sharp": "^5.13.1",
-    "gatsby-plugin-sitemap": "^6.13.0",
-    "gatsby-remark-external-links": "^0.0.4",
-    "gatsby-remark-highlight-code": "^3.3.0",
-    "gatsby-remark-images": "^7.13.0",
-    "gatsby-source-filesystem": "^5.13.0",
-    "gatsby-transformer-remark": "^6.13.0",
-    "gatsby-transformer-sharp": "^5.13.1",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-icons": "^4.12.0"
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.1.0",
+    "sharp": "^0.33.5"
   },
   "devDependencies": {
-    "@testing-library/dom": "^10.4.0",
-    "@testing-library/jest-dom": "^6.4.8",
-    "@testing-library/react": "^16.0.0",
-    "babel-jest": "^29.7.0",
-    "babel-preset-gatsby": "^3.13.0",
-    "gh-pages": "^6.2.0",
-    "identity-obj-proxy": "^3.0.0",
-    "jest": "^29.7.0",
-    "jest-environment-jsdom": "^29.7.0",
-    "prettier": "^3.3.3"
+    "@astrojs/check": "^0.9.4",
+    "gh-pages": "^6.3.0",
+    "prettier": "^3.4.2",
+    "prettier-plugin-astro": "^0.14.1",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.0"
   },
   "keywords": [
-    "gatsby"
+    "astro",
+    "blog",
+    "portfolio"
   ],
   "license": "MIT",
-  "scripts": {
-    "build": "gatsby build",
-    "build-with-prefix": "gatsby build --prefix-paths",
-    "develop": "gatsby develop",
-    "format": "prettier --write \"**/*.{js,jsx,json,md}\"",
-    "start": "npm run develop",
-    "serve": "gatsby serve",
-    "clean": "gatsby clean",
-    "test": "jest",
-    "add-domain": "echo \"mishal.dev\" > public/CNAME",
-    "deploy": "gh-pages -d public -b master",
-    "deploy-sub": "gh-pages -d public"
-  },
   "repository": {
     "type": "git",
     "url": "https://github.com/mishal23/mishal23.github.io"

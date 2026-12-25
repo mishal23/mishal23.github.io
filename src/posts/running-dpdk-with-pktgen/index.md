@@ -29,7 +29,7 @@ All the tests were done with two systems, one as the **System Under Test** which
 
 Installation of both DPDK and Pktgen-DPDK was done by compiling from source. igb_uio kernel driver was used and 2048 huge pages were allotted. Our systems had 4 NICs so we could utilize them, if your system doesn't have that many NICs, you could use tapped interfaces. Here's a diagrammatic representation of the setup.
 
-![test setup](images/Systems-DPDK.png)
+![test setup](./images/Systems-DPDK.png)
 
 ## Lua Scripts with Pktgen-DPDK
 
@@ -97,7 +97,7 @@ Layer 2 forwarding (switching) does not need IP addresses to work. Thus, we set 
 sudo ./${RTE_SDK}/examples/l2fwd/${RTE_TARGET}/app/l2fwd -c 0x55 -n 4 -- -p 0xf
 ```
 
-![l2fwd MAC address](images/l2fwd.png)
+![l2fwd MAC address](./images/l2fwd.png)
 
 - **Start pktgen-dpdk on the generator with Lua script:** Get the MAC address of the ports by starting the l2fwd application on the SUT. Set them as the destination MAC address for the ports 0 and 2 in pktgen through the Lua script shown below.
 

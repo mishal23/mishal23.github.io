@@ -1,0 +1,49 @@
+---
+interface Props {
+  data?: string
+}
+
+const { data } = Astro.props
+const customText =
+  data ||
+  "Want to read more posts like the above? Sign-up to my monthly newsletter!"
+---
+
+<div class="newsletter">
+  <p>{customText}</p>
+  <form
+    class="form embeddable-buttondown-form"
+    action="https://buttondown.email/api/emails/embed-subscribe/mishal23"
+    method="POST"
+    target="popupwindow"
+    id="buttondown-form"
+  >
+    <div class="newsletterform-item">
+      <input
+        type="email"
+        placeholder="Enter your email"
+        id="bd-email"
+        class="contact-input"
+        name="email"
+        required
+      />
+    </div>
+    <div class="newsletterform-item">
+      <input type="hidden" value="1" name="embed" />
+    </div>
+    <div class="newsletterform-item">
+      <input type="submit" value="Subscribe" class="newsletterform-btn" />
+    </div>
+  </form>
+  <p>
+    A monthly newsletter about software engineering, code, self-help and many
+    more!
+  </p>
+</div>
+
+<script>
+  const form = document.getElementById("buttondown-form")
+  form?.addEventListener("submit", () => {
+    window.open("https://buttondown.email/mishal23", "popupwindow")
+  })
+</script>

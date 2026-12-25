@@ -33,7 +33,7 @@ Net Interest Margin = (Interest income - Interest expensed) / (Net Interest earn
 
 A negative net interest margin defines the bank is borrowing more than lending which is a red flag and a greater NIM defines the bank is earning more, leading to more profits which is a green flag. This is usually reported in the press release of the results. Below is the NIM reported from the latest [HDFC Bank](https://www.bseindia.com/xml-data/corpfiling/AttachHis/704d63c1-2f25-4324-84fb-0e4afd81b0c4.pdf) and [ICICI Bank](https://www.bseindia.com/xml-data/corpfiling/AttachHis/62cd490f-29ff-4b95-9da9-957c027255dd.pdf) results.
 
-![Net Interest Margin for HDFC Bank and ICICI Bank](images/nim.png)
+![Net Interest Margin for HDFC Bank and ICICI Bank](./images/nim.png)
 
 ### Non-performing assets
 

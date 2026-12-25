@@ -1,0 +1,57 @@
+---
+import Header from "../components/Header.astro"
+import Footer from "../components/Footer.astro"
+import { siteMetadata } from "../utils/siteMetadata"
+import "../styles/style.css"
+
+interface Props {
+  title?: string
+  description?: string | null
+  keywords?: string | string[] | null
+}
+
+const { title, description, keywords } = Astro.props
+
+const metaDescription = description || siteMetadata.description
+const rawKeywords = keywords || siteMetadata.keywords
+const metaKeywords =
+  typeof rawKeywords === "string" ? rawKeywords : rawKeywords.join(", ")
+const fullTitle = title
+  ? `${title} | ${siteMetadata.title}`
+  : siteMetadata.title
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={metaDescription} />
+    {metaKeywords && <meta name="keywords" content={metaKeywords} />}
+    <meta property="og:title" content={title || siteMetadata.title} />
+    <meta property="og:image" content={siteMetadata.image} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:creator" content={siteMetadata.social.twitter} />
+    <meta name="twitter:image" content={siteMetadata.image} />
+    <meta name="twitter:title" content={title || siteMetadata.title} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta
+      name="google-site-verification"
+      content={siteMetadata.googleSiteVerification}
+    />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#2d2a2a" />
+  </head>
+  <body>
+    <section class="container wrap">
+      <Header />
+      <slot />
+    </section>
+    <Footer />
+  </body>
+</html>

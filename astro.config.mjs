@@ -1,0 +1,15 @@
+import { defineConfig } from "astro/config"
+import sitemap from "@astrojs/sitemap"
+import { rehypeExternalLinks } from "./src/utils/rehypeExternalLinks.mjs"
+
+export default defineConfig({
+  site: "https://mishal.dev",
+  integrations: [sitemap()],
+  markdown: {
+    shikiConfig: {
+      theme: "github-dark",
+      wrap: true,
+    },
+    rehypePlugins: [rehypeExternalLinks],
+  },
+})

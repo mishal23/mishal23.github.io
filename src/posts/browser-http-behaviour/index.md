@@ -14,8 +14,8 @@ So, one fine day I came across [this tweet](https://twitter.com/TmPreet/status/1
 
 How do we find out if Chrome opens a new connection or not? Notice the image below -- the connection ID remains the same for this website, whereas for a website hosted on an HTTP/1.1 server, there are multiple connection IDs.
 
-![HTTP/2](images/http-2.png)
-![HTTP/1.1](images/http-11.png)
+![HTTP/2](./images/http-2.png)
+![HTTP/1.1](./images/http-11.png)
 
 I got curious about this behaviour and wanted to understand more. I had previously studied the differences in persistent connections between HTTP/1.0 and HTTP/1.1 but never really explored the upgrades in HTTP/2 or HTTP/3.0. This seemed like a good opportunity, and thus decided to dive into it.
 
@@ -36,7 +36,7 @@ To address the limitations in pipelining, HTTP/2 introduced multiplexing. HTTP/2
 
 The diagram below depicts the differences in browser behaviour between HTTP/1.1 and HTTP/2.
 
-![Comparison between HTTP/1.1 and HTTP/2](images/compare-http-11-2.png)
+![Comparison between HTTP/1.1 and HTTP/2](./images/compare-http-11-2.png)
 
 ## Conclusion
 

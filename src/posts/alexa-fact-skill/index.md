@@ -41,7 +41,6 @@ Go to [Amazon Developer Account](https://developer.amazon.com/) and sign in, and
 ![Alexa Amazon](./images/alexa-amazon.png)
 
 On the top-right, on the Alexa Page, hover over the `Your Alexa Consoles` and click Skills.
-![Alexa Skills](./images/skill.png)
 
 Click on the `Create Skill` button.
 ![Alexa Create Skill](./images/create-skill.png)

@@ -1,0 +1,25 @@
+---
+import { getCollection } from "astro:content"
+import BaseLayout from "../../layouts/BaseLayout.astro"
+import { getTagCounts } from "../../utils/posts"
+
+const allPosts = await getCollection("posts")
+const tags = getTagCounts(allPosts)
+---
+
+<BaseLayout title="Tags">
+  <div>
+    <h1>Tags</h1>
+    <ul>
+      {
+        tags.map(({ tag, totalCount }) => (
+          <li>
+            <a href={`/tags/${tag}`} class="anchor-force-highlight">
+              {tag} ({totalCount})
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</BaseLayout>

@@ -1,0 +1,18 @@
+---
+interface Props {
+  title: string
+  date?: string
+}
+
+const { title, date } = Astro.props
+---
+
+<div class="post">
+  <div class="post-header">
+    <h1 class="title">{title}</h1>
+    {date && <div class="date">{date}</div>}
+  </div>
+  <div class="content">
+    <slot />
+  </div>
+</div>

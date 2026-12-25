@@ -1,0 +1,26 @@
+---
+import { siteMetadata } from "../utils/siteMetadata"
+
+const pathname = Astro.url.pathname.replace(/\/$/, "") || "/"
+const navItems = [
+  { href: "/about", label: "About" },
+  { href: "/projects", label: "Projects" },
+  { href: "/talks", label: "Talks" },
+  { href: "/contact", label: "Contact" },
+]
+---
+
+<div class="header">
+  <div class="logo">
+    <a href="/">{siteMetadata.title}</a>
+  </div>
+  <nav class="nav">
+    {
+      navItems.map(({ href, label }) => (
+        <a href={href} class={pathname === href ? "active" : undefined}>
+          {label}
+        </a>
+      ))
+    }
+  </nav>
+</div>

@@ -22,6 +22,9 @@ jobs:
       - name: Clean install dependencies
         run: npm ci
 
+      - name: Typecheck Astro project
+        run: npm run check
+
       - name: Run tests
         run: npm test
 

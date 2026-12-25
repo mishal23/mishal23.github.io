@@ -1,0 +1,50 @@
+---
+import { getCollection } from "astro:content"
+import BaseLayout from "../../layouts/BaseLayout.astro"
+import {
+  formatPostDate,
+  getAllUniqueTags,
+  getPostsByTag,
+} from "../../utils/posts"
+
+export async function getStaticPaths() {
+  const allPosts = await getCollection("posts")
+  const uniqueTags = getAllUniqueTags(allPosts)
+
+  return uniqueTags.map(tag => ({
+    params: { tag },
+    props: {
+      tag,
+      posts: getPostsByTag(allPosts, tag),
+    },
+  }))
+}
+
+const { tag, posts } = Astro.props
+---
+
+<BaseLayout title={`Tag: ${tag}`}>
+  <h2 class="tag-header">{tag}</h2>
+  <hr />
+  <div class="posts">
+    {
+      posts.map(post => (
+        <div class="post blurb">
+          <div class="post-header">
+            <div class="meta">
+              <div class="date">{formatPostDate(post.data.date)}</div>
+            </div>
+            <h3 class="title">
+              <a href={`/${post.id}`}>{post.data.title}</a>
+            </h3>
+          </div>
+          <div class="description">
+            {post.data.description}{" "}
+            <a href={`/${post.id}`}>(Read more ...)</a>
+          </div>
+          <hr />
+        </div>
+      ))
+    }
+  </div>
+</BaseLayout>
