@@ -9,7 +9,7 @@ blog: false
 
 Hi 👋, I'm Mishal Shah, a Software Engineer. I love developing software and like to explore Networks, Databases, Web Security. I strongly believe that technology can make the lives easier and thus keep exploring and learning. I graduated in Computer Science & Engineering from [NITK, Surathkal](https://nitk.ac.in), India.
 
-I'm currently working as a Web Solutions Engineer at Google. Before joining Google, I worked for a little over a year at Cisco as a Software Engineer. I love to explore how the internet and the web works, and you'd mostly find me reading various engineering blogs. I also plan to read some books on [my reading list](/my-reading-list).
+I'm currently working as a Software Engineer at Google. Before joining Google, I worked for a little over a year at Cisco as a Software Engineer. I love to explore how the internet and the web works, and you'd mostly find me reading various engineering blogs. I also plan to read some books on [my reading list](/my-reading-list).
 
 Participating in hackathons pump me up and every hackathon had something special to learn. The best ones were: [Smart India Hackathon 2018](https://sih.gov.in/), [code.fun.do](https://www.codefundo.io/), [InOut 6.0](https://hackinout.co/) and the one that I lead organized: [National Level Hackathon - HackVerse](https://hackverse.nitk.ac.in/2020).
 
