@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "author": "Mishal Shah <shahmishal1998@gmail.com>",
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.0.0"
   },
   "scripts": {
     "dev": "astro dev",
@@ -19,7 +19,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "format": "prettier --write \"**/*.{js,mjs,ts,astro,json,md,css}\"",
-    "deploy": "gh-pages -d dist -b master"
+    "deploy": "gh-pages -d dist -b master -t"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",

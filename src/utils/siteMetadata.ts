@@ -3,7 +3,7 @@ export const siteMetadata = {
   description:
     "Mishal Shah - Software Engineer with interests in Networks, Databases, Web Security. He's currently working at Google and in the past have worked with Cisco. He did his bachelors in Computer Science from NITK. He's also been a GSoC '19 Student, GCI '19, GSoC '20 Mentor with the ns-3 organization",
   author: "@mishal23",
-  siteUrl: "https://mishal.dev",
+  siteUrl: "https://mishal23.github.io",
   disqusShortname: "mishal23",
   googleSiteVerification: "wg6y8Zfr2js7siVPGbi0_lRuc4TzTiqRgb8LviprCZw",
   keywords: [

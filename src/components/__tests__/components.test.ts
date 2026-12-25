@@ -17,7 +17,7 @@ describe("Astro components", () => {
 
   it("renders Header with navigation links and active state", async () => {
     const html = await container.renderToString(Header, {
-      request: new Request("https://mishal.dev/about"),
+      request: new Request("https://mishal23.github.io/about"),
     })
 
     expect(html).toMatch(/<a href="\/"[^>]*>Mishal Shah<\/a>/)
@@ -83,14 +83,14 @@ describe("Astro components", () => {
   it("renders Disqus thread container and embed configuration", async () => {
     const html = await container.renderToString(Disqus, {
       props: {
-        url: "https://mishal.dev/test-post",
-        identifier: "https://mishal.dev/test-post",
+        url: "https://mishal23.github.io/test-post",
+        identifier: "https://mishal23.github.io/test-post",
         title: "Test Post",
       },
     })
     expect(html).toContain('id="disqus_thread"')
     expect(html).toContain("mishal23")
-    expect(html).toContain("https://mishal.dev/test-post")
+    expect(html).toContain("https://mishal23.github.io/test-post")
   })
 
   it("renders BaseLayout with lang, title template, and SEO meta tags", async () => {
